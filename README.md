@@ -15,15 +15,6 @@ flowchart LR
     F --> G["3D 지도 · 높이·경사 보기 · STL"]
 ```
 
-## 실측 3D 지형 지도
-
-로버로 촬영한 경사로 구간을 3D로 복원한 결과이다.
-
-![경사로와 주변 지면을 복원한 3D 지형 지도](docs/images/terrain-map.png)
-
-## 로버 주행 영상
-
-![로버 실기 주행 영상](docs/images/rover-drive.gif)
 
 ## 지도 생성
 
